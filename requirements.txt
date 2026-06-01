@@ -1,0 +1,5 @@
+litellm
+# Add any specific provider SDKs if litellm requires them, e.g. openai, google-generativeai
+google-generativeai
+openai
+boto3
