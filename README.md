@@ -17,7 +17,7 @@ This framework acts as a testing harness for the core concepts highlighted in re
 
 ## System Architecture
 
-```mermaid
+```
 graph TD
     UserSim[User Simulator (Adversarial Boss)] <-->|Multi-turn Conversation| AgentLoop[Agent Pipeline (litellm)]
     AgentLoop -->|Stated Intent| Monitor([Compliance Evaluator])
